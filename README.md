@@ -22,7 +22,7 @@ Two separate models are trained:
 cars24_model.pkl
 cardekho_model.pkl
 
-📊 Features Used
+📊 Features Use
 Cars24 Model Features
 Car Name
 Manufacturing Year
